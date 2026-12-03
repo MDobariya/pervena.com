@@ -3,20 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pervena – Automated publishing and variable data printing engine</title>
-<meta name="description" content="Pervena turns your templates and data into previews and print-ready PDFs automatically. Web-to-print, variable data printing and cloud print workflows through a REST API.">
+<title>Pervena – InDesign Server automation, web-to-print and data publishing</title>
+<meta name="description" content="Pervena builds publishing automation on Adobe InDesign Server: web-to-print editors, data-driven catalogs, variable data printing and a REST API that turns templates and data into print-ready PDFs.">
 <link rel="canonical" href="https://www.pervena.com/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#14213D">
-<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pervena">
-<meta property="og:title" content="Pervena – Automated publishing and variable data printing engine">
-<meta property="og:description" content="Turn templates and data into previews and print-ready PDFs through a REST API.">
+<meta property="og:title" content="Pervena – InDesign Server automation, web-to-print and data publishing">
+<meta property="og:description" content="Web-to-print editors, data-driven catalogs and variable data printing on Adobe InDesign Server.">
 <meta property="og:url" content="https://www.pervena.com/">
-<meta property="og:image" content="https://www.pervena.com/images/final-logo3.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://www.pervena.com/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pervena: one template, thousands of print-ready pages">
+<meta name="twitter:card" content="summary_large_image">
 
 <script type="application/ld+json">
 {
@@ -27,34 +32,191 @@
       "@id": "https://www.pervena.com/#org",
       "name": "Pervena",
       "url": "https://www.pervena.com/",
-      "logo": "https://www.pervena.com/images/final-logo3.png"
+      "logo": "https://www.pervena.com/images/logo.png",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Publishing automation services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "InDesign Server development",
+              "description": "Custom scripts, plug-ins and rendering services built on Adobe InDesign Server.",
+              "provider": {
+                "@id": "https://www.pervena.com/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Web-to-print editors",
+              "description": "Browser-based editors where customers personalize approved templates and order print-ready PDFs.",
+              "provider": {
+                "@id": "https://www.pervena.com/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data-driven publishing",
+              "description": "Catalogs, price lists and directories generated from spreadsheets, databases, JSON, XML or CSV.",
+              "provider": {
+                "@id": "https://www.pervena.com/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Variable data printing",
+              "description": "Mass personalized print runs with unique text and images on every piece.",
+              "provider": {
+                "@id": "https://www.pervena.com/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Automated resizing",
+              "description": "One master design adapted to new page sizes, orientations and formats.",
+              "provider": {
+                "@id": "https://www.pervena.com/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Publishing API and cloud rendering",
+              "description": "A REST API with job queuing and load balancing for high-volume document generation.",
+              "provider": {
+                "@id": "https://www.pervena.com/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Integrations",
+              "description": "Publishing connected to storefronts, CRM, PIM, DAM and print MIS systems.",
+              "provider": {
+                "@id": "https://www.pervena.com/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Consulting, training and support",
+              "description": "Workflow reviews, template engineering, team training and ongoing support.",
+              "provider": {
+                "@id": "https://www.pervena.com/#org"
+              }
+            }
+          }
+        ]
+      }
     },
     {
       "@type": "SoftwareApplication",
       "name": "Pervena Publishing Engine",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Cloud",
-      "publisher": { "@id": "https://www.pervena.com/#org" },
-      "description": "Publishing engine for web-to-print, variable data printing and automated print-ready PDF generation through a REST API.",
+      "publisher": {
+        "@id": "https://www.pervena.com/#org"
+      },
+      "description": "Publishing engine built on Adobe InDesign Server for web-to-print, variable data printing and automated print-ready PDF generation through a REST API.",
       "featureList": [
         "Web-to-print",
         "Variable data printing",
-        "Cloud printing",
+        "Data-driven catalogs",
         "Dynamic imaging",
         "PDF form authoring",
         "Liquid layout",
+        "Persistent text-frame fitting",
         "Job queuing and load balancing"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Adobe InDesign Server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "InDesign Server is a version of Adobe InDesign built to run on servers with no user interface. It uses the same layout and typography engine as desktop InDesign, so automated output matches what your designers create."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do my customers need InDesign to use the templates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Your designers build templates in InDesign. Customers and staff fill them in through a web browser or your own application."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What data can Pervena publish from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Spreadsheets, CSV, XML, JSON, databases, or records your application sends through our REST API."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which programming languages can we integrate with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our APIs can be called from C++, C#, AppleScript, VBScript, JavaScript, SOAP, PHP, Node and .NET."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Pervena run on our own servers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We can host and run the engine for you in the cloud, or deploy it on your own servers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a project cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every project is scoped to your documents, volumes and integrations. Tell us what you produce and we will send you an estimate."
+          }
+        }
       ]
     }
   ]
 }
 </script>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 
 <style>
+@font-face {
+  font-family: "Bricolage Grotesque"; font-style: normal; font-weight: 200 800; font-stretch: 75% 100%;
+  font-display: swap; src: url("fonts/bricolage-grotesque-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Public Sans"; font-style: normal; font-weight: 100 900;
+  font-display: swap; src: url("fonts/public-sans-latin.woff2") format("woff2");
+}
 :root {
   --paper: #F5F6F8;
   --sheet: #FFFFFF;
@@ -155,26 +317,33 @@ p { margin: 0; }
 }
 
 /* Sections */
-section { padding: 104px 0; }
+section { padding: 104px 0; scroll-margin-top: 76px; }
 section + section { border-top: 1px solid var(--rule); }
 .section-head { max-width: 40rem; margin-bottom: 56px; }
 .section-head h2 { font-size: clamp(2rem, 3.6vw, 2.9rem); }
 .section-head p { margin-top: 16px; color: var(--ink-soft); font-size: 1.1rem; }
 
-/* What we do */
-.capabilities { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border-top: 2px solid var(--ink); }
-.capabilities li { padding: 24px 24px 8px 0; }
-.capabilities h3 { font-size: 1.3rem; }
-.capabilities p { margin-top: 10px; color: var(--ink-soft); }
-.capabilities, .details, .steps, .features { list-style: none; margin: 0; padding: 0; }
+/* Services */
+.services, .details, .steps, .features, .process, .deliverables { list-style: none; margin: 0; padding: 0; }
+.services { display: grid; grid-template-columns: 1fr 1fr; gap: 0 72px; border-top: 2px solid var(--ink); }
+.services > li { padding: 32px 0 36px; border-bottom: 1px solid var(--rule); }
+.services h3 { font-size: 1.45rem; }
+.services > li > p { margin-top: 12px; color: var(--ink-soft); max-width: 34em; }
+.deliverables { margin-top: 16px; display: grid; gap: 6px; }
+.deliverables li { position: relative; padding-left: 20px; font-size: 0.96rem; }
+.deliverables li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 8px; height: 8px; background: var(--cyan); }
+.services > li:nth-child(4n+2) .deliverables li::before { background: var(--magenta); }
+.services > li:nth-child(4n+3) .deliverables li::before { background: var(--yellow); }
+.services > li:nth-child(4n+4) .deliverables li::before { background: var(--ink); }
 
-.engine { margin-top: 96px; display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 64px; }
-.engine .intro h3 { font-size: 1.9rem; }
+/* Engine */
+.engine { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 64px; }
+.engine .intro h2 { font-size: clamp(2rem, 3.6vw, 2.9rem); }
 .engine .intro p { margin-top: 16px; color: var(--ink-soft); }
 .engine .intro { position: sticky; top: 110px; align-self: start; }
 .details li { padding: 22px 0; border-top: 1px solid var(--rule); }
 .details li:first-child { border-top: 0; padding-top: 0; }
-.details h4 { font-family: var(--display); font-size: 1.15rem; margin: 0 0 6px; }
+.details h3 { font-family: var(--display); font-size: 1.15rem; margin: 0 0 6px; }
 .details p { color: var(--ink-soft); max-width: 38em; }
 
 /* How it works */
@@ -193,6 +362,31 @@ section + section { border-top: 1px solid var(--rule); }
 .steps p { margin-top: 8px; color: #B9C1D6; font-size: 0.98rem; }
 .steps .out-jpg::before { border-color: var(--cyan); color: var(--cyan); }
 .steps .out-pdf::before { border-color: var(--magenta); color: #FF5AAE; }
+
+/* Industries */
+.industries { margin: 0; border-top: 2px solid var(--ink); }
+.industries > div { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 64px; padding: 22px 0; border-bottom: 1px solid var(--rule); }
+.industries dt { font: 700 1.25rem/1.25 var(--display); }
+.industries dd { margin: 0; color: var(--ink-soft); }
+
+/* Process */
+.process { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; counter-reset: stage; }
+.process li { counter-increment: stage; border-top: 1px solid var(--ink); padding-top: 18px; }
+.process li::before { content: counter(stage); display: block; font: 700 2.6rem/1 var(--display); color: var(--cyan); margin-bottom: 18px; }
+.process h3 { font-size: 1.2rem; }
+.process p { margin-top: 8px; color: var(--ink-soft); }
+
+/* FAQ */
+.faq-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 64px; }
+.faq-grid .section-head a { color: var(--ink); text-underline-offset: 4px; }
+.faq { border-top: 2px solid var(--ink); }
+.faq details { border-bottom: 1px solid var(--rule); }
+.faq summary { list-style: none; cursor: pointer; padding: 22px 40px 22px 0; position: relative; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary h3 { font-size: 1.2rem; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%); font: 500 1.6rem/1 var(--display); }
+.faq details[open] summary::after { content: "\2212"; }
+.faq details p { padding: 0 40px 24px 0; color: var(--ink-soft); max-width: 40em; }
 
 /* Features */
 .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px 40px; }
@@ -225,9 +419,11 @@ footer a { text-decoration: none; }
 footer a:hover { color: var(--ink); }
 
 @media (max-width: 980px) {
-  .hero .wrap, .engine, .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+  .hero .wrap, .engine, .contact-grid, .faq-grid { grid-template-columns: 1fr; gap: 48px; }
   .engine .intro { position: static; }
-  .capabilities { grid-template-columns: 1fr 1fr; }
+  .services { grid-template-columns: 1fr; }
+  .process { grid-template-columns: 1fr 1fr; }
+  .industries > div { grid-template-columns: 1fr; gap: 6px; }
   .steps { grid-template-columns: 1fr; gap: 28px; }
   .steps li { padding: 0 0 0 56px; min-height: 36px; }
   .steps li::after { top: 44px; left: 18px; right: auto; width: 1.5px; height: calc(100% - 20px); }
@@ -235,12 +431,13 @@ footer a:hover { color: var(--ink); }
 }
 @media (max-width: 720px) {
   .site-header .wrap { flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; }
-  .site-header nav { width: 100%; overflow-x: auto; }
-  .site-header nav ul { gap: 20px; white-space: nowrap; }
+  .site-header nav { width: 100%; }
+  .site-header nav ul { flex-wrap: wrap; gap: 6px 20px; }
+  section { scroll-margin-top: 120px; }
   .site-header nav a.btn { background: none; color: var(--ink); padding: 0; }
   .hero { padding: 56px 0 72px; }
   section { padding: 72px 0; }
-  .capabilities, .features { grid-template-columns: 1fr; }
+  .features, .process { grid-template-columns: 1fr; }
   form { grid-template-columns: 1fr; padding: 22px; }
   .proof { --b: 22px; --m: 14px; }
   .proof .sheet { padding: 32px 22px 24px; }
@@ -256,12 +453,13 @@ footer a:hover { color: var(--ink); }
 
 <header class="site-header">
   <div class="wrap">
-    <a href="/" aria-label="Pervena home"><img src="images/final-logo3.png" alt="Pervena Publishing Socket" width="170" height="65"></a>
+    <a href="/" aria-label="Pervena home"><img src="images/logo.svg" alt="Pervena" width="172" height="52"></a>
     <nav aria-label="Main">
       <ul>
-        <li><a href="#what">What we do</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#industries">Industries</a></li>
         <li><a href="#how">How it works</a></li>
-        <li><a href="#features">Features</a></li>
+        <li><a href="#faq">FAQ</a></li>
         <li><a class="btn" href="#contact">Contact us</a></li>
       </ul>
     </nav>
@@ -273,10 +471,10 @@ footer a:hover { color: var(--ink); }
     <div class="wrap">
       <div>
         <h1>One template. Thousands of print-ready pages.</h1>
-        <p class="lede">Pervena is a publishing engine for web-to-print and variable data printing. Send your template and data through our REST API and get back previews and print-ready PDFs, automatically.</p>
+        <p class="lede">Pervena builds and runs publishing automation on Adobe InDesign Server. Web-to-print editors, data-driven catalogs and variable data printing: send your template and data through our REST API and get back previews and print-ready PDFs.</p>
         <div class="actions">
           <a class="btn" href="#contact">Talk to us about your workflow</a>
-          <a class="btn btn-ghost" href="#how">See how it works</a>
+          <a class="btn btn-ghost" href="#services">See our services</a>
         </div>
       </div>
 
@@ -302,33 +500,71 @@ footer a:hover { color: var(--ink); }
     </div>
   </div>
 
-  <section id="what" aria-labelledby="what-h">
+  <section id="services" aria-labelledby="services-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="what-h">What we do</h2>
-        <p>Pervena automates the work between a design template and a finished print file, so your team stops building every piece by hand.</p>
+        <h2 id="services-h">Services</h2>
+        <p>We design, build and run publishing automation for companies that produce documents at volume, from a single web-to-print editor to a full rendering platform.</p>
       </div>
-      <ul class="capabilities">
-        <li><h3>Web to print</h3><p>Powerful yet easy to host and easy to manage.</p></li>
-        <li><h3>Variable data printing</h3><p>Create mass print orders with unique data on each individual piece in the print.</p></li>
-        <li><h3>Cloud printing</h3><p>Print-ready file delivery in the cloud using automated workflows.</p></li>
-        <li><h3>Interactive publishing</h3><p>Online catalogs, targeted email, video and image management.</p></li>
+      <ul class="services">
+        <li>
+          <h3>InDesign Server development</h3>
+          <p>We build custom automation on Adobe InDesign Server: scripts, plug-ins and rendering services that produce your documents without anyone opening InDesign.</p>
+          <ul class="deliverables"><li>Custom InDesign scripting</li><li>Template engineering and conversion</li><li>Desktop-to-server workflow migration</li></ul>
+        </li>
+        <li>
+          <h3>Web-to-print editors</h3>
+          <p>A browser-based editor where your customers or staff personalize approved templates, check a live preview and order a print-ready PDF. Brand rules keep fonts, colors and layout locked where you need them.</p>
+          <ul class="deliverables"><li>Locked and editable fields per template</li><li>Live JPG and PDF previews</li><li>Embeds in your storefront or portal</li></ul>
+        </li>
+        <li>
+          <h3>Data-driven publishing</h3>
+          <p>Catalogs, price lists, directories and reports built straight from spreadsheets, databases, JSON, XML or CSV, in print and online editions.</p>
+          <ul class="deliverables"><li>Dynamic tables and copyfitting</li><li>Conditional content and growing page counts</li><li>Scheduled or on-demand builds</li></ul>
+        </li>
+        <li>
+          <h3>Variable data printing</h3>
+          <p>Mailers, postcards, statements and direct mail where every piece carries its own text and images, merged from lists of any size.</p>
+          <ul class="deliverables"><li>Personalized text and images</li><li>Batch PDFs ready for press</li><li>Proofs for every record before printing</li></ul>
+        </li>
+        <li>
+          <h3>Automated resizing</h3>
+          <p>Adapt one master design to new page sizes, orientations and formats with liquid layout rules instead of rebuilding each version by hand.</p>
+          <ul class="deliverables"><li>Print, display and social sizes</li><li>Frames that fit their text</li><li>Rules you control for every object</li></ul>
+        </li>
+        <li>
+          <h3>Publishing API and cloud rendering</h3>
+          <p>Our REST API puts the Pervena engine behind your application. Job queuing and load balancing keep rendering fast under heavy concurrent load, hosted by us or on your own servers.</p>
+          <ul class="deliverables"><li>RESTful job API</li><li>Queues, priorities and load balancing</li><li>Cloud or on-premises deployment</li></ul>
+        </li>
+        <li>
+          <h3>Integrations</h3>
+          <p>Connect publishing to the systems you already run, so orders, products and assets flow into documents without re-keying.</p>
+          <ul class="deliverables"><li>E-commerce storefronts</li><li>CRM, PIM and DAM systems</li><li>Print MIS and production queues</li></ul>
+        </li>
+        <li>
+          <h3>Consulting, training and support</h3>
+          <p>From the first workflow review to years after launch, we help your team get the most from automated publishing.</p>
+          <ul class="deliverables"><li>Workflow and template reviews</li><li>Training for designers and developers</li><li>Ongoing technical support</li></ul>
+        </li>
       </ul>
+    </div>
+  </section>
 
-      <div class="engine">
-        <div class="intro">
-          <h3>Dynamic imaging</h3>
-          <p>Our engine and APIs use the design, layout and typographic capabilities of InDesign, Photoshop and Illustrator to create automated documents programmatically. Call them from C++, C#, AppleScript, VBScript, JavaScript, SOAP, PHP, Node or .NET.</p>
-        </div>
-        <ul class="details">
-          <li><h4>PDF form authoring</h4><p>Design a form with full stylistic freedom. Add interactive form fields within your design before you export to PDF, and set the tab order using the Articles panel.</p></li>
-          <li><h4>Liquid layout</h4><p>Adapt content for different page sizes or orientations. Liquid page rules adjust text and images automatically when you create a layout with different dimensions.</p></li>
-          <li><h4>Works with all Adobe formats</h4><p>Bring in artwork and images from other Adobe applications. InDesign Server supports native Photoshop (PSD), Illustrator (AI) and Acrobat (PDF) files.</p></li>
-          <li><h4>Persistent text-frame fitting</h4><p>Frames resize to fit their text based on simple parameters, expanding and shrinking as headlines, callouts or other variable content change.</p></li>
-          <li><h4>Job queuing and load balancing</h4><p>Reduce downtime and improve responsiveness. Prioritize tasks with job queues and spread work across multiple servers with load balancing.</p></li>
-          <li><h4>Browser-based editing for reports</h4><p>Let customers update annual reports and other data-heavy publications in a browser instead of trading marked-up PDFs. You set the templates and PDF settings, so files print correctly the first time.</p></li>
-        </ul>
+  <section id="engine" aria-labelledby="engine-h">
+    <div class="wrap engine">
+      <div class="intro">
+        <h2 id="engine-h">Inside the Pervena engine</h2>
+        <p>Our engine and APIs use the design, layout and typographic capabilities of InDesign, Photoshop and Illustrator to create automated documents programmatically. Call them from C++, C#, AppleScript, VBScript, JavaScript, SOAP, PHP, Node or .NET.</p>
       </div>
+      <ul class="details">
+          <li><h3>PDF form authoring</h3><p>Design a form with full stylistic freedom. Add interactive form fields within your design before you export to PDF, and set the tab order using the Articles panel.</p></li>
+          <li><h3>Liquid layout</h3><p>Adapt content for different page sizes or orientations. Liquid page rules adjust text and images automatically when you create a layout with different dimensions.</p></li>
+          <li><h3>Works with all Adobe formats</h3><p>Bring in artwork and images from other Adobe applications. InDesign Server supports native Photoshop (PSD), Illustrator (AI) and Acrobat (PDF) files.</p></li>
+          <li><h3>Persistent text-frame fitting</h3><p>Frames resize to fit their text based on simple parameters, expanding and shrinking as headlines, callouts or other variable content change.</p></li>
+          <li><h3>Job queuing and load balancing</h3><p>Reduce downtime and improve responsiveness. Prioritize tasks with job queues and spread work across multiple servers with load balancing.</p></li>
+          <li><h3>Browser-based editing for reports</h3><p>Let customers update annual reports and other data-heavy publications in a browser instead of trading marked-up PDFs. You set the templates and PDF settings, so files print correctly the first time.</p></li>
+        </ul>
     </div>
   </section>
 
@@ -348,6 +584,39 @@ footer a:hover { color: var(--ink); }
     </div>
   </section>
 
+  <section id="industries" aria-labelledby="industries-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="industries-h">Industries we serve</h2>
+        <p>Any business that sends the same kind of document with different content is a fit. These are the teams we work with most.</p>
+      </div>
+      <dl class="industries">
+        <div><dt>Print service providers</dt><dd>Web-to-print storefronts, business cards and stationery, automated prepress</dd></div>
+        <div><dt>Retail and e-commerce</dt><dd>Catalogs, weekly flyers, shelf signage, personalized product prints</dd></div>
+        <div><dt>Real estate</dt><dd>Listing brochures, flyers, window cards, agent marketing kits</dd></div>
+        <div><dt>Travel and hospitality</dt><dd>Itineraries, brochures, menus, event programs</dd></div>
+        <div><dt>Financial services and insurance</dt><dd>Personalized statements, policy documents, annual reports</dd></div>
+        <div><dt>Education and publishing</dt><dd>Course packs, directories, reference guides, books</dd></div>
+        <div><dt>Marketing teams and agencies</dt><dd>Brand-locked templates, localized campaigns, multi-size ad sets</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="process-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="process-h">How we work with you</h2>
+        <p>Most projects move through the same four stages, whether you need one template automated or a full platform.</p>
+      </div>
+      <ol class="process">
+        <li><h3>Discovery</h3><p>We review what you produce, where the data lives and how jobs reach print today.</p></li>
+        <li><h3>Template engineering</h3><p>We prepare your InDesign templates with the fields, styles and rules the engine fills.</p></li>
+        <li><h3>Integration</h3><p>We connect the API to your website, storefront or data sources and test with real records.</p></li>
+        <li><h3>Launch and support</h3><p>We go live with you, train your team and stay on for updates and support.</p></li>
+      </ol>
+    </div>
+  </section>
+
   <section id="features" aria-labelledby="features-h">
     <div class="wrap">
       <div class="section-head">
@@ -361,6 +630,41 @@ footer a:hover { color: var(--ink); }
         <li><h3>Adaptive workflows</h3><p>Workflows that fit the way your jobs are processed.</p></li>
         <li><h3>Variable data printing</h3><p>Unique data on every individual piece of a mass print order.</p></li>
       </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-h">
+    <div class="wrap faq-grid">
+      <div class="section-head">
+        <h2 id="faq-h">Questions</h2>
+        <p>Something else on your mind? <a href="#contact">Ask us directly.</a></p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary><h3>What is Adobe InDesign Server?</h3></summary>
+          <p>InDesign Server is a version of Adobe InDesign built to run on servers with no user interface. It uses the same layout and typography engine as desktop InDesign, so automated output matches what your designers create.</p>
+        </details>
+        <details>
+          <summary><h3>Do my customers need InDesign to use the templates?</h3></summary>
+          <p>No. Your designers build templates in InDesign. Customers and staff fill them in through a web browser or your own application.</p>
+        </details>
+        <details>
+          <summary><h3>What data can Pervena publish from?</h3></summary>
+          <p>Spreadsheets, CSV, XML, JSON, databases, or records your application sends through our REST API.</p>
+        </details>
+        <details>
+          <summary><h3>Which programming languages can we integrate with?</h3></summary>
+          <p>Our APIs can be called from C++, C#, AppleScript, VBScript, JavaScript, SOAP, PHP, Node and .NET.</p>
+        </details>
+        <details>
+          <summary><h3>Can Pervena run on our own servers?</h3></summary>
+          <p>Yes. We can host and run the engine for you in the cloud, or deploy it on your own servers.</p>
+        </details>
+        <details>
+          <summary><h3>What does a project cost?</h3></summary>
+          <p>Every project is scoped to your documents, volumes and integrations. Tell us what you produce and we will send you an estimate.</p>
+        </details>
+      </div>
     </div>
   </section>
 
@@ -392,9 +696,10 @@ footer a:hover { color: var(--ink); }
     <p>&copy; <span id="yr">2026</span> Pervena</p>
     <nav aria-label="Footer">
       <ul>
-        <li><a href="#what">What we do</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#industries">Industries</a></li>
         <li><a href="#how">How it works</a></li>
-        <li><a href="#features">Features</a></li>
+        <li><a href="#faq">FAQ</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
