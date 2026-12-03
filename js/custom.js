@@ -1,0 +1,10 @@
+jQuery(function($){$(window).scroll(function(){if($(window).scrollTop()>200){$('#go-top').fadeIn();}else{$('#go-top').fadeOut();}});$(window).resize(function(){$('.slider-caption').each(function(){var cap_height=$(this).actual('outerHeight');$(this).css('margin-top',-(cap_height/2));})}).resize();$(window).on('load',function(){var pagerWidth=$('#message-slider .bx-pager').outerWidth();$('#message-slider .bx-pager').css('margin-left',-(pagerWidth/2));})
+$('.text-slider').bxSlider({controls:false});$('.project-slider').bxSlider({minSlides:1,maxSlides:2,slideWidth:263,slideMargin:10,controls:false,moveSlide:1,});$(".fancybox-gallery").nivoLightbox();$('.testimonail-content:first').show();$('.testimonial-thumb:first').addClass('active');$('.testimonial-thumb').click(function(){$('.testimonial-thumb').removeClass('active');$(this).addClass('active');var id=$(this).attr('id');$('.testimonail-content').hide();$('.'+id).fadeIn();return false;});$('.search-icon a').click(function(){$('.search-box').addClass('active');});$('.search-box .close').click(function(){$('.search-box').removeClass('active');});$(document).ready(function(){$(document).on("scroll",onScroll);$(document).on('click','a[href^="#"]',function(e){var id=$(this).attr('href');var $id=$(id);if($id.length===0){return;}
+e.preventDefault();$('li').each(function(){$(this).removeClass('current-menu-item');})
+$(this).parent().addClass('current-menu-item');if($('#masthead').hasClass('header-fixed'))
+{var pos=$(id).offset().top-85;}
+else
+{var pos=$(id).offset().top-170;}
+$('body, html').animate({scrollTop:pos},800);});});function onScroll(event){var y=$(document).scrollTop(),header=$("#masthead");if(y>=85){header.addClass('header-fixed');}else{header.removeClass('header-fixed');}
+var scrollPos=$(document).scrollTop();$('.menu li').each(function(){var currLink=$(this);var refElement=$(currLink.children('a').attr("href"));if(refElement.position().top-100<=scrollPos&&refElement.position().top-100+refElement.height()-100>scrollPos){$('.menu ul li').removeClass("current-menu-item");currLink.addClass("current-menu-item");}
+else{currLink.removeClass("current-menu-item");}});}});
